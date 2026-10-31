@@ -19,5 +19,5 @@ I'm a final-year BE student specializing in **Artificial Intelligence and Machin
 - SIH 2024 Finalist
 
 ### Let's Connect!
-- LinkedIn: [YOUR LINKEDIN URL](https://www.linkedin.com/in/shweta-nakhate-b234822a8/)
+- LinkedIn: [LINKEDIN URL](https://www.linkedin.com/in/shweta-nakhate-b234822a8/)
 
